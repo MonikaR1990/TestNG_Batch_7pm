@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SuiteTest" parallel="classes" thread-count="3">
+
+    <test name="TestLevel">
+  
+        <classes>
+            <class name="org.testngsection.GroupTestEx"/>
+             <class name="org.testngsection.GroupTestEx2"/>
+             <class name="org.testngsection.MyFirstTest"></class>
+        </classes>
+    </test>
+
+</suite>
